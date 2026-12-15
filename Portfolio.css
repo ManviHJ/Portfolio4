@@ -369,7 +369,7 @@ button:hover{
 .skill-category {
   margin: 30px auto;
   max-width: 1100px;
-  text-align: left;
+  text-align: center;
 }
 
 .skill-category h3 {
