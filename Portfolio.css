@@ -338,10 +338,10 @@ button:hover{
 }
 
 /*skill section*/
-#skill{
+/* #skill{
     padding:50px;
     text-align: center;
-}
+} */
 #skills h2{
     margin-bottom:25px;
     align-items: center;
@@ -352,13 +352,13 @@ button:hover{
     flex-wrap: wrap;
 
 }
-.skill{
+/* .skill{
     background-color: #14A3A6;;
     color: rgb(0, 0, 0);
     padding: 12px 75px;
     margin: 10px;
     border-radius: 20px;
-}
+} */
 .skill:hover{
     background-color: #2cced1;
     transform: translateY(-3px);
@@ -392,6 +392,7 @@ button:hover{
   padding: 15px;
   border-radius: 30px;
   background: #19a3a5;
+  align-items: center;
   color: #111;
 }
 
