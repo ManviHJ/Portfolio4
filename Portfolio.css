@@ -366,6 +366,41 @@ button:hover{
     
 }
 
+.skill-category {
+  margin: 30px auto;
+  max-width: 1100px;
+  text-align: left;
+}
+
+.skill-category h3 {
+  color: navy;
+  font-size: 20px;
+  margin-bottom: 15px;
+}
+
+.skill-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  gap: 15px;
+}
+
+/* .skill {
+  flex: 0 1 160px;
+  text-align: center;
+  padding: 15px;
+  border-radius: 30px;
+  background: #19a3a5;
+  color: #111;
+} */
+
+@media (max-width: 600px) {
+  .skill {
+    flex: 1 1 120px;
+  }
+}
+
+
 .intern-section{
     padding: 60px 40px;
     background-color: #F5F9FC;
