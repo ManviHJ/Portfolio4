@@ -386,14 +386,14 @@ button:hover{
   gap: 15px;
 }
 
-/* .skill {
+.skill {
   flex: 0 1 160px;
   text-align: center;
   padding: 15px;
   border-radius: 30px;
   background: #19a3a5;
   color: #111;
-} */
+}
 
 @media (max-width: 600px) {
   .skill {
